@@ -44,7 +44,7 @@ overlap. **The textbook algorithm loses**, and the repo says so.
 
 **[Discipline Cipher](https://github.com/Kunz5/discipline-cipher)** — a shipped,
 installable app for tracking study and training against a levelling system with
-76 achievements, skill trees and weekly stakes you commit to in advance. 26,000
+63 achievements, skill trees and weekly stakes you commit to in advance. 26,000
 lines of TypeScript, React and Supabase, native on iOS and Android via Capacitor.
 
 Twenty-three tables with Row Level Security on all twenty-three. The client talks
