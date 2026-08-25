@@ -23,7 +23,7 @@ integrate over 100 ms windows, and commit a detection only after the alarm has
 sounded continuously for two seconds. The hardware limitation forced a better
 design than a clean digital pin would have.
 
-**[JARVIS](https://github.com/Kunz5/jarvis)** — a local-first AI agent. 5,400
+**[JARVIS](https://github.com/Kunz5/jarvis)** — a local-first AI agent. 5,500
 lines of Python: a language model running on my own GPU through Ollama, ChromaDB
 vector memory that survives restarts, a tool registry, and live Google Calendar,
 Gmail and Drive integration.
@@ -59,7 +59,7 @@ hoisting 396 kB of charting library into the entry graph took initial JavaScript
 from **2,422 kB to 705 kB** — 64 % less, gzipped, before first paint.
 
 **[calendar-assistant](https://github.com/Kunz5/calendar-assistant)** — the
-296-line CLI that became JARVIS. Type `physics revision 6-8pm friday`, get a
+300-line CLI that became JARVIS. Type `physics revision 6-8pm friday`, get a
 calendar event; type `submit math project by the 20th`, get a Google Task. Kept
 public because the progression is the point.
 
