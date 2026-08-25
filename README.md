@@ -42,6 +42,22 @@ not scored 99 %, it has failed. Boustrophedon cellular decomposition against a
 raster baseline and an inward spiral, measured on coverage, distance, turns and
 overlap. **The textbook algorithm loses**, and the repo says so.
 
+**[Discipline Cipher](https://github.com/Kunz5/discipline-cipher)** — a shipped,
+installable app for tracking study and training against a levelling system with
+76 achievements, skill trees and weekly stakes you commit to in advance. 26,000
+lines of TypeScript, React and Supabase, native on iOS and Android via Capacitor.
+
+Twenty-three tables with Row Level Security on all twenty-three. The client talks
+straight to Postgres with no server-side API layer, so every access rule lives in
+the database as a policy keyed on `auth.uid()` — one missing policy and that
+table is readable by anyone holding the anon key, which ships in every browser
+bundle by design.
+
+Before publishing it I found the whole app was shipping as a single 2.4 MB
+JavaScript file. Route-level code splitting and fixing a vendor chunk that was
+hoisting 396 kB of charting library into the entry graph took initial JavaScript
+from **2,422 kB to 705 kB** — 64 % less, gzipped, before first paint.
+
 **[calendar-assistant](https://github.com/Kunz5/calendar-assistant)** — the
 296-line CLI that became JARVIS. Type `physics revision 6-8pm friday`, get a
 calendar event; type `submit math project by the 20th`, get a Google Task. Kept
@@ -74,7 +90,8 @@ explains why instead.
 `Mechanical` Fusion 360 · 3D printing · rack-and-pinion mechanisms · design for print
 `AI` local LLMs via Ollama · vector memory · tool-calling agents · agent safety
 `Algorithms` coverage path planning · A\* · cellular decomposition · state machines
-`Languages` Python · C++ · JavaScript · Java
+`Web` React · TypeScript · Vite · Tailwind · Supabase / Postgres · RLS · PWA · Capacitor
+`Languages` Python · C++ · TypeScript · JavaScript · Java · SQL
 
 ---
 
