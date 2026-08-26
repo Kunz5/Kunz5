@@ -100,3 +100,7 @@ explains why instead.
 Adding wheel-encoder odometry to MineRoverX so a planned sweep can actually be
 executed and the **achieved** coverage logged against the **planned** coverage.
 That comparison is the number that would make the whole thing real.
+
+---
+
+*Kunaal Nirmal Khanwani*
